@@ -1,0 +1,6 @@
+{
+  "name": "Clubbit",
+  "description": "The AI-powered command center for student organizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
